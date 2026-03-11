@@ -45,7 +45,7 @@ Please refer to the MIL-Lab repository for instructions for obtaining model weig
 + model: ML classifier (i.e. Logistic Regression, MLP, Random Forest, ect..)
 + validation strategy: stratified 5-fold cross-validation
 
-# Notebook 2 (feather_finetuning.ipynb): 
+# Notebook 2 (feather_finetuning.ipynb) Patch Level Finetuning of a Pretrained MIL Model : 
 
 **Goal**: Demonstrate the light fine-tuning of a pretrained ABMIL model for more task specific finetuning of extracted foundation model features.
 
