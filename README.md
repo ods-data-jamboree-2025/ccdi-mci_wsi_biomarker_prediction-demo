@@ -1,10 +1,10 @@
 # Binary Biomarker Prediction from Whole Slide Images (WSI)
 Demonstration of workflows used for binary biomarker prediction from whole slide images (WSI). Includes (1) slide-level embedding baselines using classical ML models and (2) light fine-tuning of a pretrained attention-based MIL model (FEATHER).
 
-While the original jamboree project focused on:
+While the original jamboree project focused on pediatric Gliomas and specifically:
 + BRAFV600E mutation prediction
 + KIAA1549::BRAF fusion prediction
-+ Pediatric gliomas
+
 
 this repository intentionally keeps things task-agnostic. The goal is to demonstrate reusable modeling patterns for any binary biomarker prediction task using WSI features.
 
